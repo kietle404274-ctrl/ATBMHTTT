@@ -1,0 +1,98 @@
+{
+  "accuracy": {
+    "baseline_mean": 0.9847,
+    "baseline_ci95_low": 0.9845,
+    "baseline_ci95_high": 0.9849,
+    "proposed_mean": 0.9855,
+    "proposed_ci95_low": 0.9852,
+    "proposed_ci95_high": 0.9859,
+    "delta_mean": 0.0008,
+    "t_statistic": 7.5883,
+    "p_value": 0.01693,
+    "significant_005": true
+  },
+  "pa_f1": {
+    "baseline_mean": 0.8122,
+    "baseline_ci95_low": 0.8046,
+    "baseline_ci95_high": 0.8198,
+    "proposed_mean": 0.8143,
+    "proposed_ci95_low": 0.8025,
+    "proposed_ci95_high": 0.826,
+    "delta_mean": 0.0021,
+    "t_statistic": 1.3946,
+    "p_value": 0.29785,
+    "significant_005": false
+  },
+  "TaF1": {
+    "baseline_mean": 0.5815,
+    "baseline_ci95_low": 0.5752,
+    "baseline_ci95_high": 0.5879,
+    "proposed_mean": 0.7018,
+    "proposed_ci95_low": 0.6875,
+    "proposed_ci95_high": 0.7161,
+    "delta_mean": 0.1202,
+    "t_statistic": 34.8149,
+    "p_value": 0.00082,
+    "significant_005": true
+  },
+  "event_f1": {
+    "baseline_mean": 0.6573,
+    "baseline_ci95_low": 0.6501,
+    "baseline_ci95_high": 0.6645,
+    "proposed_mean": 0.809,
+    "proposed_ci95_low": 0.7919,
+    "proposed_ci95_high": 0.8261,
+    "delta_mean": 0.1517,
+    "t_statistic": 41.1785,
+    "p_value": 0.00059,
+    "significant_005": true
+  },
+  "event_recall": {
+    "baseline_mean": 0.84,
+    "baseline_ci95_low": 0.84,
+    "baseline_ci95_high": 0.84,
+    "proposed_mean": 0.8933,
+    "proposed_ci95_low": 0.8646,
+    "proposed_ci95_high": 0.922,
+    "delta_mean": 0.0533,
+    "t_statistic": 8.0,
+    "p_value": 0.01527,
+    "significant_005": true
+  },
+  "detected_events": {
+    "baseline_mean": 42.0,
+    "baseline_ci95_low": 42.0,
+    "baseline_ci95_high": 42.0,
+    "proposed_mean": 44.6667,
+    "proposed_ci95_low": 43.2324,
+    "proposed_ci95_high": 46.1009,
+    "delta_mean": 2.6667,
+    "t_statistic": 8.0,
+    "p_value": 0.01527,
+    "significant_005": true
+  },
+  "mean_delay_sec": {
+    "baseline_mean": 29.746,
+    "baseline_ci95_low": 28.671,
+    "baseline_ci95_high": 30.821,
+    "proposed_mean": 22.7513,
+    "proposed_ci95_low": 20.9664,
+    "proposed_ci95_high": 24.5363,
+    "delta_mean": -6.9947,
+    "t_statistic": -11.5012,
+    "p_value": 0.00748,
+    "significant_005": true
+  },
+  "fpr_events_per_hour": {
+    "baseline_mean": 0.3877,
+    "baseline_ci95_low": 0.3615,
+    "baseline_ci95_high": 0.414,
+    "proposed_mean": 0.1679,
+    "proposed_ci95_low": 0.1548,
+    "proposed_ci95_high": 0.1811,
+    "delta_mean": -0.2198,
+    "t_statistic": -24.0,
+    "p_value": 0.00173,
+    "significant_005": true
+  }
+}

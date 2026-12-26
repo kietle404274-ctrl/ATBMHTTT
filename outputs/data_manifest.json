@@ -1,0 +1,105 @@
+{
+  "dataset": "HAI Security Dataset",
+  "version": "hai-21.03",
+  "license": "CC BY 4.0",
+  "source_archive": "D:\\TAI_LIEU_HOC_TAP\\ATBMHTTT\\Dataset\\hai-master.zip",
+  "num_features": 79,
+  "files": [
+    {
+      "file": "train1.csv",
+      "rows": 216001,
+      "cols": 84,
+      "duration_hours": 60.0,
+      "attack_seconds": 0,
+      "attack_ratio_pct": 0.0,
+      "attack_events": 0,
+      "start_time": "2020-07-11 00:00:00",
+      "end_time": "2020-07-13 12:00:00",
+      "sha256": "fdd0162315b32817ba665e2cc8990eb09c47c4edc29683a86b11dc9df062b3a9"
+    },
+    {
+      "file": "train2.csv",
+      "rows": 226801,
+      "cols": 84,
+      "duration_hours": 63.0,
+      "attack_seconds": 0,
+      "attack_ratio_pct": 0.0,
+      "attack_events": 0,
+      "start_time": "2020-07-31 22:00:00",
+      "end_time": "2020-08-03 13:00:00",
+      "sha256": "c330af06a24f5fe3df864dddc0e9cbbbfd27db2e005bd32dc8ab3eb2ab356337"
+    },
+    {
+      "file": "train3.csv",
+      "rows": 478801,
+      "cols": 84,
+      "duration_hours": 133.0,
+      "attack_seconds": 0,
+      "attack_ratio_pct": 0.0,
+      "attack_events": 0,
+      "start_time": "2020-08-04 22:00:00",
+      "end_time": "2020-08-10 11:00:00",
+      "sha256": "de09120c617bad5f4f3cab86705137fe7ced4b1123fb67ffdf67fd645f3d1b8f"
+    },
+    {
+      "file": "test1.csv",
+      "rows": 43201,
+      "cols": 84,
+      "duration_hours": 12.0,
+      "attack_seconds": 629,
+      "attack_ratio_pct": 1.456,
+      "attack_events": 5,
+      "start_time": "2020-07-07 15:00:00",
+      "end_time": "2020-07-08 03:00:00",
+      "sha256": "532de41bed372206941609d05b763958f59abecfd63c8c123649f823452e445e"
+    },
+    {
+      "file": "test2.csv",
+      "rows": 118801,
+      "cols": 84,
+      "duration_hours": 33.0,
+      "attack_seconds": 3449,
+      "attack_ratio_pct": 2.903,
+      "attack_events": 20,
+      "start_time": "2020-07-09 15:00:00",
+      "end_time": "2020-07-11 00:00:00",
+      "sha256": "c5572e0ed19906107ceb56c4b4f40e165153fc7ba87b3506230d53d2478c29bb"
+    },
+    {
+      "file": "test3.csv",
+      "rows": 108001,
+      "cols": 84,
+      "duration_hours": 30.0,
+      "attack_seconds": 1535,
+      "attack_ratio_pct": 1.421,
+      "attack_events": 8,
+      "start_time": "2020-07-13 00:00:00",
+      "end_time": "2020-07-14 06:00:00",
+      "sha256": "bff835894baff0c73871bc01ece4f5cf759d455a049e808b012128767420caaf"
+    },
+    {
+      "file": "test4.csv",
+      "rows": 39601,
+      "cols": 84,
+      "duration_hours": 11.0,
+      "attack_seconds": 1157,
+      "attack_ratio_pct": 2.922,
+      "attack_events": 5,
+      "start_time": "2020-07-28 12:00:00",
+      "end_time": "2020-07-28 23:00:00",
+      "sha256": "51380fd28fd985b94a10cae3d8b80926becb3af9f233f2d3a38ab8be9482a482"
+    },
+    {
+      "file": "test5.csv",
+      "rows": 92401,
+      "cols": 84,
+      "duration_hours": 25.67,
+      "attack_seconds": 2177,
+      "attack_ratio_pct": 2.356,
+      "attack_events": 12,
+      "start_time": "2020-07-30 10:50:00",
+      "end_time": "2020-07-31 12:30:00",
+      "sha256": "f0d59308b167ed95d0e81fb3e27c906682c9b21d3dba0ab4c4d696565df35179"
+    }
+  ]
+}

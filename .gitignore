@@ -1,0 +1,31 @@
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local raw datasets (downloaded separately; see README)
+Dataset/
+data/
+*.zip
+
+# Intermediate temporary training logs & per-run checkpoints
+outputs/runs/
+outputs/legacy_baseline/
+outputs/openalex_audit/
+outputs/figures/Kien_Truc_*.png
+notify_training.py
+*.log
+*.err

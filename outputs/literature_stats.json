@@ -1,0 +1,145 @@
+{
+  "source": "OpenAlex API (https://api.openalex.org/works)",
+  "retrieved_at": "2026-12-15 04:30:56",
+  "queries": {
+    "ics_anomaly_detection": {
+      "total_2018_2025": 1163,
+      "by_year": {
+        "2018": 55,
+        "2019": 73,
+        "2020": 95,
+        "2021": 94,
+        "2022": 105,
+        "2023": 129,
+        "2024": 170,
+        "2025": 442
+      }
+    },
+    "ics_benchmark_datasets": {
+      "total_2018_2025": 127,
+      "by_year": {
+        "2018": 1,
+        "2019": 3,
+        "2020": 8,
+        "2021": 12,
+        "2022": 10,
+        "2023": 17,
+        "2024": 26,
+        "2025": 50
+      }
+    },
+    "modern_sota_ics": {
+      "total_2018_2025": 473,
+      "by_year": {
+        "2019": 6,
+        "2020": 9,
+        "2021": 15,
+        "2022": 41,
+        "2023": 79,
+        "2024": 117,
+        "2025": 206
+      }
+    }
+  },
+  "top_venues_ics_ad": [],
+  "top_sources_ics_ad": [
+    {
+      "name": "IEEE Access",
+      "count": 26
+    },
+    {
+      "name": "Sensors",
+      "count": 20
+    },
+    {
+      "name": "SSRN Electronic Journal",
+      "count": 20
+    },
+    {
+      "name": "Lecture notes in computer science",
+      "count": 18
+    },
+    {
+      "name": "Electronics",
+      "count": 16
+    },
+    {
+      "name": "Applied Sciences",
+      "count": 14
+    },
+    {
+      "name": "arXiv",
+      "count": 14
+    },
+    {
+      "name": "Energies",
+      "count": 13
+    },
+    {
+      "name": "Renewable Energy",
+      "count": 12
+    },
+    {
+      "name": "Expert Systems with Applications",
+      "count": 10
+    },
+    {
+      "name": "Computers & Security",
+      "count": 9
+    },
+    {
+      "name": "Lecture notes in electrical engineering",
+      "count": 8
+    }
+  ],
+  "top_publishers_ics_ad": [
+    {
+      "name": "Institute of Electrical and Electronics Engineers",
+      "count": 333
+    },
+    {
+      "name": "Elsevier BV",
+      "count": 107
+    },
+    {
+      "name": "Springer Nature",
+      "count": 103
+    },
+    {
+      "name": "Multidisciplinary Digital Publishing Institute",
+      "count": 84
+    },
+    {
+      "name": "Springer Science+Business Media",
+      "count": 64
+    },
+    {
+      "name": "Association for Computing Machinery",
+      "count": 33
+    },
+    {
+      "name": "Wiley",
+      "count": 22
+    },
+    {
+      "name": "Institute of Physics",
+      "count": 18
+    },
+    {
+      "name": "IOP Publishing",
+      "count": 18
+    },
+    {
+      "name": "Institution of Engineering and Technology",
+      "count": 13
+    },
+    {
+      "name": "Springer International Publishing",
+      "count": 11
+    },
+    {
+      "name": "Frontiers Media",
+      "count": 8
+    }
+  ]
+}

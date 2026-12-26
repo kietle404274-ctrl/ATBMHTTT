@@ -1,0 +1,20 @@
+{
+  "HAI 20.07": {
+    "raw_features": 59,
+    "active_features": 51,
+    "train_rows": 550800,
+    "test_rows": 444600,
+    "train_files": 2,
+    "test_files": 2,
+    "attack_events": 38,
+    "attack_ratio_pct": 3.94
+  },
+  "PSM": {
+    "raw_features": 25,
+    "active_features": 25,
+    "train_rows": 132481,
+    "test_rows": 87841,
+    "attack_events": 72,
+    "attack_ratio_pct": 27.76
+  }
+}

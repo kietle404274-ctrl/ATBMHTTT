@@ -1,0 +1,41 @@
+dataset_zip: "D:/TAI_LIEU_HOC_TAP/ATBMHTTT/Dataset/hai-master.zip"
+version: "hai-21.03"
+window_size: 90
+train_stride: 65
+val_stride: 60
+eval_stride: 1
+datasets:
+  hai2103: {path: hai-master.zip, seconds: 1}
+  hai2007: {path: hai-master/hai-master/hai-20.07, seconds: 1, train_stride: 85, epochs: 5}
+  psm:
+    path: PSM
+    seconds: 60
+    train_stride: 25
+    val_stride: 20
+    epochs: 5
+    scoring: {static_quantile: 0.99, static_smooth_window: 5, topk_sensors: 3, proposed_smooth_window: 5, pot_init_quantile: 0.96, pot_risk_q: 0.004, hysteresis_ratio: 0.80, min_persist_sec: 180}
+val_ratio: 0.2
+seeds: [42, 123, 2026]
+
+model:
+  proposed_name: "BiMamba-iTransKAN + RevIN + Top-K/POT"
+  d_model: 48
+  d_temporal: 96
+  d_state: 12
+  n_heads: 4
+  kan_gridsize: 3
+  dropout: 0.08
+  batch_size: 256
+  lr: 0.002
+  weight_decay: 0.0001
+  epochs: 7
+
+scoring:
+  static_quantile: 0.995
+  static_smooth_window: 30
+  topk_sensors: 5
+  proposed_smooth_window: 16
+  pot_init_quantile: 0.985
+  pot_risk_q: 0.0012
+  hysteresis_ratio: 0.78
+  min_persist_sec: 10

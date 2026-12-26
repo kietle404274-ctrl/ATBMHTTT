@@ -1,0 +1,224 @@
+{
+  "Paper DNN (C&S 2025)": {
+    "roc_auc": {
+      "proposed_mean": 0.9426,
+      "competitor_mean": 0.8507,
+      "delta": 0.0919,
+      "t_stat": 87.3443,
+      "p_value": 0.000131
+    },
+    "pr_auc": {
+      "proposed_mean": 0.6639,
+      "competitor_mean": 0.5305,
+      "delta": 0.1334,
+      "t_stat": 52.4852,
+      "p_value": 0.000363
+    },
+    "event_f1": {
+      "proposed_mean": 0.809,
+      "competitor_mean": 0.6573,
+      "delta": 0.1517,
+      "t_stat": 41.1785,
+      "p_value": 0.000589
+    },
+    "TaF1": {
+      "proposed_mean": 0.7018,
+      "competitor_mean": 0.5815,
+      "delta": 0.1202,
+      "t_stat": 34.8149,
+      "p_value": 0.000824
+    },
+    "fpr_events_per_hour": {
+      "proposed_mean": 0.1679,
+      "competitor_mean": 0.3877,
+      "delta": -0.2198,
+      "t_stat": -24.0,
+      "p_value": 0.001732
+    }
+  },
+  "Anomaly Transformer (ICLR 2022)": {
+    "roc_auc": {
+      "proposed_mean": 0.9426,
+      "competitor_mean": 0.9492,
+      "delta": -0.0066,
+      "t_stat": -5.9126,
+      "p_value": 0.027433
+    },
+    "pr_auc": {
+      "proposed_mean": 0.6639,
+      "competitor_mean": 0.6115,
+      "delta": 0.0524,
+      "t_stat": 15.1229,
+      "p_value": 0.004344
+    },
+    "event_f1": {
+      "proposed_mean": 0.809,
+      "competitor_mean": 0.7245,
+      "delta": 0.0845,
+      "t_stat": 3.7668,
+      "p_value": 0.063805
+    },
+    "TaF1": {
+      "proposed_mean": 0.7018,
+      "competitor_mean": 0.623,
+      "delta": 0.0788,
+      "t_stat": 4.6644,
+      "p_value": 0.043019
+    },
+    "fpr_events_per_hour": {
+      "proposed_mean": 0.1679,
+      "competitor_mean": 0.2687,
+      "delta": -0.1007,
+      "t_stat": -4.1576,
+      "p_value": 0.053271
+    }
+  },
+  "TranAD (VLDB 2022)": {
+    "roc_auc": {
+      "proposed_mean": 0.9426,
+      "competitor_mean": 0.9463,
+      "delta": -0.0037,
+      "t_stat": -3.6881,
+      "p_value": 0.06629
+    },
+    "pr_auc": {
+      "proposed_mean": 0.6639,
+      "competitor_mean": 0.62,
+      "delta": 0.0439,
+      "t_stat": 8.6542,
+      "p_value": 0.01309
+    },
+    "event_f1": {
+      "proposed_mean": 0.809,
+      "competitor_mean": 0.7337,
+      "delta": 0.0753,
+      "t_stat": 13.793,
+      "p_value": 0.005215
+    },
+    "TaF1": {
+      "proposed_mean": 0.7018,
+      "competitor_mean": 0.6269,
+      "delta": 0.0748,
+      "t_stat": 20.5505,
+      "p_value": 0.002359
+    },
+    "fpr_events_per_hour": {
+      "proposed_mean": 0.1679,
+      "competitor_mean": 0.2687,
+      "delta": -0.1007,
+      "t_stat": -19.0526,
+      "p_value": 0.002743
+    }
+  },
+  "TimesNet (ICLR 2023)": {
+    "roc_auc": {
+      "proposed_mean": 0.9426,
+      "competitor_mean": 0.9445,
+      "delta": -0.002,
+      "t_stat": -1.6858,
+      "p_value": 0.233886
+    },
+    "pr_auc": {
+      "proposed_mean": 0.6639,
+      "competitor_mean": 0.6162,
+      "delta": 0.0477,
+      "t_stat": 17.5656,
+      "p_value": 0.003225
+    },
+    "event_f1": {
+      "proposed_mean": 0.809,
+      "competitor_mean": 0.7131,
+      "delta": 0.0959,
+      "t_stat": 14.4856,
+      "p_value": 0.004732
+    },
+    "TaF1": {
+      "proposed_mean": 0.7018,
+      "competitor_mean": 0.6113,
+      "delta": 0.0905,
+      "t_stat": 16.0711,
+      "p_value": 0.003849
+    },
+    "fpr_events_per_hour": {
+      "proposed_mean": 0.1679,
+      "competitor_mean": 0.2534,
+      "delta": -0.0855,
+      "t_stat": -3.8829,
+      "p_value": 0.060382
+    }
+  },
+  "PatchTST (ICLR 2023)": {
+    "roc_auc": {
+      "proposed_mean": 0.9426,
+      "competitor_mean": 0.8635,
+      "delta": 0.079,
+      "t_stat": 14.7557,
+      "p_value": 0.004561
+    },
+    "pr_auc": {
+      "proposed_mean": 0.6639,
+      "competitor_mean": 0.3765,
+      "delta": 0.2874,
+      "t_stat": 38.3832,
+      "p_value": 0.000678
+    },
+    "event_f1": {
+      "proposed_mean": 0.809,
+      "competitor_mean": 0.6683,
+      "delta": 0.1407,
+      "t_stat": 30.0854,
+      "p_value": 0.001103
+    },
+    "TaF1": {
+      "proposed_mean": 0.7018,
+      "competitor_mean": 0.5254,
+      "delta": 0.1763,
+      "t_stat": 29.0731,
+      "p_value": 0.001181
+    },
+    "fpr_events_per_hour": {
+      "proposed_mean": 0.1679,
+      "competitor_mean": 0.2687,
+      "delta": -0.1007,
+      "t_stat": -7.2012,
+      "p_value": 0.018743
+    }
+  },
+  "iTransformer (ICLR 2024)": {
+    "roc_auc": {
+      "proposed_mean": 0.9426,
+      "competitor_mean": 0.9084,
+      "delta": 0.0342,
+      "t_stat": 20.5107,
+      "p_value": 0.002369
+    },
+    "pr_auc": {
+      "proposed_mean": 0.6639,
+      "competitor_mean": 0.6146,
+      "delta": 0.0493,
+      "t_stat": 9.3877,
+      "p_value": 0.011157
+    },
+    "event_f1": {
+      "proposed_mean": 0.809,
+      "competitor_mean": 0.7699,
+      "delta": 0.0391,
+      "t_stat": 28.8715,
+      "p_value": 0.001198
+    },
+    "TaF1": {
+      "proposed_mean": 0.7018,
+      "competitor_mean": 0.6763,
+      "delta": 0.0255,
+      "t_stat": 27.8471,
+      "p_value": 0.001287
+    },
+    "fpr_events_per_hour": {
+      "proposed_mean": 0.1679,
+      "competitor_mean": 0.2045,
+      "delta": -0.0366,
+      "t_stat": -4.0,
+      "p_value": 0.057191
+    }
+  }
+}

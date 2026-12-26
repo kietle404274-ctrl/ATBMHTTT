@@ -1,0 +1,7 @@
+model,mean_roc_auc,std_roc_auc,mean_event_f1,std_event_f1,mean_TaF1,mean_pa_f1
+Paper DNN (C&S 2025),0.809,0.0678,0.4919,0.274,0.4206,0.6513
+Anomaly Transformer (ICLR 2022),0.8186,0.1543,0.5209,0.1064,0.4292,0.7355
+TranAD (VLDB 2022),0.8162,0.1551,0.5521,0.083,0.4567,0.742
+TimesNet (ICLR 2023),0.8186,0.1493,0.5919,0.0885,0.4978,0.7351
+PatchTST (ICLR 2023),0.7689,0.1204,0.5334,0.0655,0.4179,0.7277
+BiMamba-iTransKAN (Proposed),0.829,0.1388,0.5699,0.1394,0.4825,0.702

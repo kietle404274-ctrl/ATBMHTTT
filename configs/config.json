@@ -1,0 +1,32 @@
+{
+  "dataset_zip": "D:/TAI_LIEU_HOC_TAP/ATBMHTTT/Dataset/hai-master.zip",
+  "version": "hai-21.03",
+  "window_size": 90,
+  "train_stride": 90,
+  "val_stride": 60,
+  "eval_stride": 6,
+  "val_ratio": 0.2,
+  "seeds": [42, 123, 2026],
+  "model": {
+    "proposed_name": "BiMamba-iTransKAN + RevIN + Top-K/POT",
+    "d_model": 32,
+    "d_state": 8,
+    "n_heads": 4,
+    "kan_gridsize": 3,
+    "dropout": 0.1,
+    "batch_size": 256,
+    "lr": 0.0025,
+    "weight_decay": 0.0001,
+    "epochs": 5
+  },
+  "scoring": {
+    "static_quantile": 0.995,
+    "static_smooth_window": 30,
+    "topk_sensors": 4,
+    "proposed_smooth_window": 8,
+    "pot_init_quantile": 0.98,
+    "pot_risk_q": 0.0025,
+    "hysteresis_ratio": 0.85,
+    "min_persist_sec": 3
+  }
+}
